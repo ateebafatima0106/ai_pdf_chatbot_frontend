@@ -1,0 +1,12 @@
+/.gradle/
+/.kotlin/
+/build/
+/captures/
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+
+# Local signing configuration
+key.properties
+**/*.keystore
+**/*.jks
